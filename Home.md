@@ -13,6 +13,3 @@ Welcome to the OpenSource documentation of NanoSupport
  * Installation
  * ...
 * Frequently Asked Questions
-
-***
-<sub>[NanoSupport](https://wordpress.org/plugins/nanosupport) &mdash; WordPress Support Ticketing Plugin made by [**nano**designs](http://nanodesignsbd.com)</sub>
