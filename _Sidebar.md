@@ -1,4 +1,4 @@
-## Index
+# Table of Index
 * [Introduction &amp; Features](https://github.com/nanodesigns/nanosupport/wiki/Introduction-&-Features)
 * Getting Started
     * [Installation](https://github.com/nanodesigns/nanosupport/wiki/Installation)
