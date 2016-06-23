@@ -13,4 +13,5 @@ Welcome to the OpenSource documentation of NanoSupport
     * [Installation](https://github.com/nanodesigns/nanosupport/wiki/Installation)
         * [Automatic Installation](https://github.com/nanodesigns/nanosupport/wiki/Automatic-Installation)
         * [Manual Installation](https://github.com/nanodesigns/nanosupport/wiki/Manual-Installation)
+    * [How to Use](https://github.com/nanodesigns/nanosupport/wiki/How-to-Use)
 * [FAQ - Frequently Asked Questions](https://github.com/nanodesigns/nanosupport/wiki/Frequently-Asked-Questions)
