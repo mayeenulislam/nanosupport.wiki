@@ -12,4 +12,4 @@ Welcome to the OpenSource documentation of NanoSupport
 * Getting Started
  * Installation
  * ...
-* Frequently Asked Questions
+* [FAQ - Frequently Asked Questions](https://github.com/nanodesigns/nanosupport/wiki/Frequently-Asked-Questions)
