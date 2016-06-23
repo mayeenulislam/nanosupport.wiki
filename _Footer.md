@@ -1,1 +1,1 @@
-<sub>[NanoSupport](https://wordpress.org/plugins/nanosupport) &mdash; WordPress Support Ticketing Plugin made by [**nano**designs](http://nanodesignsbd.com)</sub>
+[NanoSupport](https://wordpress.org/plugins/nanosupport) &mdash; WordPress Support Ticketing Plugin made by [**nano**designs](http://nanodesignsbd.com)
