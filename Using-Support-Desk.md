@@ -1,0 +1,1 @@
+NanoSupport has a **Support Desk** in front end, activated with the shortcode `[nanosupport-desk]` &mdash; Typically with the URL `/support-desk`, if the user change the support desk destination from the Settings.
