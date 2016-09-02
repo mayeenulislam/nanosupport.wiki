@@ -1,6 +1,3 @@
-Create a fully featured Support Center within your WordPress environment without any third party software, completely FREE
-
-## Description
 Create a fully featured Support Center within your WordPress environment without any third party software, for completely FREE of cost.
 
 **No** 3rd party support ticketing system required, **no** external site/api dependency, **simply** create your own fully featured Support Center within your WordPress environment, and take your support into the next level.
