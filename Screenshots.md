@@ -9,3 +9,9 @@
 
 ## Settings - fully featured Settings page for complete customization
 ![settings-nanosupport](https://cloud.githubusercontent.com/assets/4551598/18212046/a9a339ae-7162-11e6-976a-12e4958733ff.png)
+
+## Knowledgebase
+![knowledgebase](https://cloud.githubusercontent.com/assets/4551598/18212074/d17ae8aa-7162-11e6-800e-3845c91e80a3.png)
+
+## Email Template
+![email-template](https://cloud.githubusercontent.com/assets/4551598/18212094/e83db9fa-7162-11e6-92bc-2bb4f9d4b6f1.png)
