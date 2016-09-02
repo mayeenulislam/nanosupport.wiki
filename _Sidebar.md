@@ -1,5 +1,6 @@
 # Table of Index
 * [Introduction &amp; Features](https://github.com/nanodesigns/nanosupport/wiki/Introduction-&-Features)
+* [Screenshots](https://github.com/nanodesigns/nanosupport/wiki/Screenshots)
 * Getting Started
     * [Installation](https://github.com/nanodesigns/nanosupport/wiki/Installation)
         * [Automatic Installation](https://github.com/nanodesigns/nanosupport/wiki/Automatic-Installation)
