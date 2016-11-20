@@ -16,3 +16,11 @@
 
 ### Q: How the plugin can be well integrated with my theme?
 **A:** NanoSupport has smart templating. You can find all its templates inside the `/templates/` directory. To make your theme completely integrated with the plugin's templates you can simply make a directory in your theme named `nanosupport/` and can overrite the plugin's templates with your custom one.
+
+
+### Q: Registration: how to automatically create the username from email?
+**A:** Open the NanoSupport Settings page. In **General &raquo; Account Settings** section, check _☑️ Yes, automatically generate username from user email_
+
+
+### Q: Registration: how to automatically create the password for the user?
+**A:** Open the NanoSupport Settings page. In **General &raquo; Account Settings** section, check _☑️ Yes, automatically generate password for the user_
