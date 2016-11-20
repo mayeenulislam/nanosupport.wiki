@@ -19,8 +19,8 @@
 
 
 ### Q: Registration: how to automatically create the username from email?
-**A:** Open the NanoSupport Settings page. In **General &raquo; Account Settings** section, check _☑️ Yes, automatically generate username from user email_
+**A:** Open the NanoSupport Settings page. In **General &raquo; Account Settings** section, check _☑️ Yes, automatically generate username from user email_. An email will notify the user about their username that's automatically created.
 
 
 ### Q: Registration: how to automatically create the password for the user?
-**A:** Open the NanoSupport Settings page. In **General &raquo; Account Settings** section, check _☑️ Yes, automatically generate password for the user_
+**A:** Open the NanoSupport Settings page. In **General &raquo; Account Settings** section, check _☑️ Yes, automatically generate password for the user_. An email will notify the user about their password that's automatically created.
