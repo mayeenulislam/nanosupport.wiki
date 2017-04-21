@@ -4,7 +4,7 @@ Override the template directory path.
 **Parameters**
 * _(string)_ directory name
 
----
+<br>
 
 ### `apply_filters( 'nanosupport_get_template_part', $template, $slug, $name )`
 Override 3rd party plugin filter template part
