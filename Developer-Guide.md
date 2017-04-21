@@ -23,3 +23,7 @@ Now you need two tools to make the rest ready:
 ### 01b. Installing grunt
 
 ## 02. Start Developing
+
+### Hooks
+* [Filter Hooks](https://github.com/nanodesigns/nanosupport/wiki/NanoSupport-Filter-Hooks)
+* Action Hooks
