@@ -1,3 +1,5 @@
+> _this page is under construction and soon will be available in all details (inshALLAH)_
+
 ### `apply_filters( 'ns_template_path', 'nanosupport/' )`
 Override the template directory path.
 
