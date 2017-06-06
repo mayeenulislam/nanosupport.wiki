@@ -24,7 +24,7 @@ http://example.com/knowledgebase/{category-1}/{category-2}/.../{category-n}/{doc
 ```
 
 But Red Alert:
-> **☠️ CAUTION ☠️**<br>
+> **⛔ CAUTION ⛔**<br>
 > Changing public URL might lead huge amount of 404 errors, and can affect SEO, if not properly redirected.
 
 So, if you use the feature, use it before it's too late, or take proper action to redirect KB Document URLs to the newly created URLs.
