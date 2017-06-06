@@ -20,6 +20,7 @@ Welcome to the OpenSource documentation of NanoSupport
     * [User Roles](https://github.com/nanodesigns/nanosupport/wiki/User-Roles)
     * [How to make Support Agent?](https://github.com/nanodesigns/nanosupport/wiki/How-to-make-Support-Agent%3F)
     * [URL Rewriting Knowledgebase docs](https://github.com/nanodesigns/nanosupport/wiki/URL-Rewriting-Knowledgebase-docs)
+    * [Copy Ticket into Knowledgebase Document](https://github.com/nanodesigns/nanosupport/wiki/Copy-Ticket-into-Knowledgebase-Document)
 * [Translation](https://github.com/nanodesigns/nanosupport/wiki/Translation)
 * [Contribute](https://github.com/nanodesigns/nanosupport/wiki/Contribute)
 * [FAQ - Frequently Asked Questions](https://github.com/nanodesigns/nanosupport/wiki/Frequently-Asked-Questions)
