@@ -1,3 +1,5 @@
+With version `v0.4.1` or higher you can add a ticket on behalf of any registered user the site.
+
 ## Step 1: Enable the Author meta box
 On the Add New Ticket/Edit Ticket window, on the very top-right, under the top bar, click on the "Screen Options" and make sure that that **Author** box is :ballot_box_with_check: _checked_.
 ![author-checkbox](https://user-images.githubusercontent.com/4551598/31802098-125fc796-b56e-11e7-83c4-53a6a1a07143.png)
