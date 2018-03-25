@@ -2,6 +2,8 @@ For a quick overview you can consult the [Contribution Guide](https://github.com
 
 > _this page is under construction and soon will be available in all details (inshALLAH)_
 
+[![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
+
 ## 01. Get the project development-ready
 Contributing code to the project need **git** installed in your system, so that you can clone the repository.
 
