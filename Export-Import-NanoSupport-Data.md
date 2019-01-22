@@ -18,11 +18,10 @@ You will get two (2) WXR (`.xml`) files: one is for the Support Tickets and othe
 
 ### Step 0 - BEFORE IMPORTING 💀
 Before importing, make sure:
-1. **A complete database and file backup of your target host before proceeding**.
-2. To consult the ["Before Importing" section in the Codex page](https://codex.wordpress.org/Importing_Content#Before_Importing) to avoid any anomaly during import, and
-3. The NanoSupport Plugin is **installed and active** on the target installation.
-
-![wordpress-nanosupport-installed-and-active](https://user-images.githubusercontent.com/4551598/51508803-106f6280-1e21-11e9-9d22-bee9b90db497.png)
+1. **A complete database and file backup of your target host before proceeding**,
+2. To consult the ["Before Importing" section in the Codex page](https://codex.wordpress.org/Importing_Content#Before_Importing) to avoid any anomaly during import,
+3. The NanoSupport Plugin is **installed and active** on the target installation, and
+4. To import the Products/Downloads first, if you have the NanoSupport E-Commerce feature active.
 
 ### Step 1 - Install WordPress Installer plugin if not installed
 In your destination WordPress installation, in the admin panel, proceed to **Tools &raquo; Import**, and _click_ on the "Install Now" link under WordPress, if the WordPress importer plugin is not installed. If you have the plugin installed, you can proceed to Step 2.
