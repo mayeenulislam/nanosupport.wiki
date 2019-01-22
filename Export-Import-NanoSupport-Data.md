@@ -9,7 +9,7 @@ In your WordPress admin panel, proceed to **Tools &raquo; Export**, and _choose_
 
 ![wordpress-export-nanosupport-tickets-knowledgebase](https://user-images.githubusercontent.com/4551598/51507460-43aef300-1e1b-11e9-9c28-59aa73aad4aa.png)
 
-You will get two (2) WXR (`.xml`) files.
+You will get two (2) WXR (`.xml`) files: one is for the Support Tickets and other is for the Knowledgebase.
 
 ## Import in Next Installation
 
@@ -48,6 +48,8 @@ make sure the _check_ ☑️ *Download and import file attachments* checkbox to 
 and finally hit the <kbd>Submit</kbd> button to start importing
 
 ![wordpress-import-nanosupport-ticket-knowledgebase-data-files](https://user-images.githubusercontent.com/4551598/51507835-f3d12b80-1e1c-11e9-9f7e-c0ad35e0fa59.png)
+
+*You would need to repeat the process if you have two files to import.*
 
 > **Disclaimer**<br>
 > WordPress Importer is a WordPress Core feature with its own features, caveat and necessity, like php allowed memory, maximum execution time etc. If you find any error during the importing process, make sure to consult the [WordPress Import Codex page](https://codex.wordpress.org/Importing_Content#WordPress), and [WordPress Importer plugin repository](https://wordpress.org/plugins/wordpress-importer/) for necessary instructions. We won't be liable for any discrepancy using the tool.
