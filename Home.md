@@ -22,6 +22,7 @@ Welcome to the OpenSource documentation of NanoSupport
     * [URL Rewriting Knowledgebase docs](https://github.com/nanodesigns/nanosupport/wiki/URL-Rewriting-Knowledgebase-docs)
     * [Copy Ticket into Knowledgebase Document](https://github.com/nanodesigns/nanosupport/wiki/Copy-Ticket-into-Knowledgebase-Document)
     * [How to add ticket on behalf of someone else?](https://github.com/nanodesigns/nanosupport/wiki/How-to-add-ticket-on-behalf-of-someone-else%3F)
+    * [Export-Import NanoSupport Data](https://github.com/nanodesigns/nanosupport/wiki/Export-Import-NanoSupport-Data)
 * [Translation](https://github.com/nanodesigns/nanosupport/wiki/Translation)
 * [Contribute](https://github.com/nanodesigns/nanosupport/wiki/Contribute)
 * [FAQ - Frequently Asked Questions](https://github.com/nanodesigns/nanosupport/wiki/Frequently-Asked-Questions)
