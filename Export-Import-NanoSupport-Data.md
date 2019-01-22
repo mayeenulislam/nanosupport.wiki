@@ -1,7 +1,7 @@
 It is easy to have all the NanoSupport Tickets and Knowledgebase articles be transferred from one installation to another.
 
 > **NOTE**<br>
-> The following process only export-import NanoSupport Tickets, Replies, Meta data, Knowledgebase Docs and Attachments. You would need to set the NanoSupport Settings again on your target host.
+> The following process only export-import NanoSupport Tickets, Replies, Departments, Metadata, Knowledgebase Docs, Categories, and Attachments. You would need to set the NanoSupport Settings again on your target host.
 
 # Brief
 You can do that using the WordPress Export-Import feature embedded by core, and using their guideline in [WordPress Import Codex page](https://codex.wordpress.org/Importing_Content#WordPress), and [WordPress Importer plugin repository](https://wordpress.org/plugins/wordpress-importer/) if you need any assistance.
@@ -62,4 +62,4 @@ Success, if everything is okay. *You would need to repeat the process if you hav
 > **Disclaimer**<br>
 > WordPress Importer is a WordPress Core feature with its own features, caveat, and necessity, like PHP allowed memory, maximum execution time etc. If you find any error during the importing process, make sure to consult the [WordPress Import Codex page](https://codex.wordpress.org/Importing_Content#WordPress), and [WordPress Importer plugin repository](https://wordpress.org/plugins/wordpress-importer/) for necessary instructions. For any failed import make sure to remove any clutter (like imported user etc.) before proceeding to attempt again.
 > 
-> We won't be liable for any discrepancy using the tool, unless it's a proven fault of our plugin.
+> We won't be liable for any discrepancy using the tool unless it's a proven fault of our plugin.
