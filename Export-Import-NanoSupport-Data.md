@@ -1,7 +1,7 @@
-It's easy to have all the NanoSupport Tickets and Knowledgebase articles be transferred from one installation to another.
+It is easy to have all the NanoSupport Tickets and Knowledgebase articles be transferred from one installation to another.
 
 # Brief
-You can do that using the WordPress Export-Import feature embedded by core, and using their guideline in [WordPress Import Codex page](https://codex.wordpress.org/Importing_Content#WordPress), and [WordPress Importer plugin repository](https://wordpress.org/plugins/wordpress-importer/), if you need any assistance.
+You can do that using the WordPress Export-Import feature embedded by core, and using their guideline in [WordPress Import Codex page](https://codex.wordpress.org/Importing_Content#WordPress), and [WordPress Importer plugin repository](https://wordpress.org/plugins/wordpress-importer/) if you need any assistance.
 
 # Step by Step Guidelines
 ## Export from Parent Installation
@@ -14,13 +14,15 @@ You will get two (2) WXR (`.xml`) files: one is for the Support Tickets and othe
 ## Import in Next Installation
 
 ### Step 0 - BEFORE IMPORTING 💀
-✅ **Make sure to have a complete database and file backup of your target host before proceeding**.<br>
-✅ Make sure to consult the ["Before Importing" section in the Codex page](https://codex.wordpress.org/Importing_Content#Before_Importing) to avoid any anomaly during import, and<br>
-✅ Make sure NanoSupport Plugin is **installed and active** on the target installation.<br>
+Before importing, make sure:
+1. **A complete database and file backup of your target host before proceeding**.
+2. To consult the ["Before Importing" section in the Codex page](https://codex.wordpress.org/Importing_Content#Before_Importing) to avoid any anomaly during import, and
+3. The NanoSupport Plugin is **installed and active** on the target installation.
+
 ![wordpress-nanosupport-installed-and-active](https://user-images.githubusercontent.com/4551598/51508803-106f6280-1e21-11e9-9d22-bee9b90db497.png)
 
 ### Step 1 - Install WordPress Installer plugin if not installed
-In your destination WordPress installation, in admin panel, proceed to **Tools &raquo; Import**, and _click_ on the "Install Now" link under WordPress, if the WordPress importer plugin is not installed. If you have the plugin installed, you can proceed to the Step 2.
+In your destination WordPress installation, in the admin panel, proceed to **Tools &raquo; Import**, and _click_ on the "Install Now" link under WordPress, if the WordPress importer plugin is not installed. If you have the plugin installed, you can proceed to Step 2.
 
 ![wordpress-import-nanosupport-tickets-knowledgebase](https://user-images.githubusercontent.com/4551598/51507479-55909600-1e1b-11e9-9025-ae221030e658.png)
 
@@ -49,7 +51,13 @@ and finally hit the <kbd>Submit</kbd> button to start importing
 
 ![wordpress-import-nanosupport-ticket-knowledgebase-data-files](https://user-images.githubusercontent.com/4551598/51507835-f3d12b80-1e1c-11e9-9f7e-c0ad35e0fa59.png)
 
-*You would need to repeat the process if you have two files to import.*
+
+### Done
+Success, if everything is okay. *You would need to repeat the process if you have two files to import.*
+
+![wordpress-nanosupport-import-success](https://user-images.githubusercontent.com/4551598/51509378-0b131780-1e23-11e9-8497-67f4746f23d7.png)
 
 > **Disclaimer**<br>
-> WordPress Importer is a WordPress Core feature with its own features, caveat and necessity, like php allowed memory, maximum execution time etc. If you find any error during the importing process, make sure to consult the [WordPress Import Codex page](https://codex.wordpress.org/Importing_Content#WordPress), and [WordPress Importer plugin repository](https://wordpress.org/plugins/wordpress-importer/) for necessary instructions. We won't be liable for any discrepancy using the tool.
+> WordPress Importer is a WordPress Core feature with its own features, caveat, and necessity, like PHP allowed memory, maximum execution time etc. If you find any error during the importing process, make sure to consult the [WordPress Import Codex page](https://codex.wordpress.org/Importing_Content#WordPress), and [WordPress Importer plugin repository](https://wordpress.org/plugins/wordpress-importer/) for necessary instructions. For any failed import make sure to remove any clutter (like imported user etc.) before proceeding to attempt again.
+> 
+> We won't be liable for any discrepancy using the tool, unless it's a proven fault of our plugin.
