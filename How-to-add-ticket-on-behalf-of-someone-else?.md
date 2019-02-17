@@ -23,6 +23,7 @@ For example, placing the following code in your theme's `functions.php` will add
 ```php
 <?php
 add_filter( 'nanosupport_assigned_user_role', 'mycode_add_subscriber_to_ns_user_dropdown' );
+
 function mycode_add_subscriber_to_ns_user_dropdown($array) {
     $new_array = array(
     	'subscriber' => __('Subscriber')
