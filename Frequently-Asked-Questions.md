@@ -15,7 +15,7 @@
 **A:** On plugin's 'Settings' page, in 'General' tab, you can **uncheck** the *Enable Notices and Navigation on NanoSupport pages to disable them.
 
 ### Q: How the plugin can be well integrated with my theme?
-**A:** NanoSupport has smart templating. You can find all its templates inside the `/templates/` directory. To make your theme completely integrated with the plugin's templates you can simply make a directory in your theme named `nanosupport/` and can overrite the plugin's templates with your custom one.
+**A:** NanoSupport has smart templating. You can find all its templates inside the `/templates/` directory. To make your theme completely integrated with the plugin's templates you can simply make a directory in your theme named `nanosupport/` and can override the plugin's templates with your custom one.
 
 
 ### Q: Registration: how to automatically create the username from email?
