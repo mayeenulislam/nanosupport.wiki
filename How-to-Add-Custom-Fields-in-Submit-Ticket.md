@@ -83,4 +83,5 @@ $user_meta = get_user_meta(get_current_user_id(), 'custom_field', true);
 echo $user_meta;
 ```
 
-
+### More Information
+* [How to add custom fields to the WordPress registration form](http://techiescircle.com/add-custom-fields-wordpress-registration-form/), by _Shishir_
