@@ -28,3 +28,4 @@ Welcome to the OpenSource documentation of NanoSupport
 * [FAQ - Frequently Asked Questions](https://github.com/nanodesigns/nanosupport/wiki/Frequently-Asked-Questions)
 * Customization
     * [Adding Custom Fields](https://github.com/nanodesigns/nanosupport/wiki/How-to-Add-Custom-Fields-in-Submit-Ticket)
+    * [Troubleshooting NanoSupport](https://github.com/nanodesigns/nanosupport/wiki/Troubleshooting-NanoSupport)
